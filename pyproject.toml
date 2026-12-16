@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seqtoolkit"
+version = "0.1.0"
+description = "Small, dependency-free DNA/RNA sequence utilities for bioinformatics students"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Arsalan Siddique" }]
+keywords = ["bioinformatics", "dna", "rna", "fasta", "sequence"]
+
+[tool.setuptools]
+packages = ["seqtoolkit"]
